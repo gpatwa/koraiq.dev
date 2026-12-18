@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KoraIQ — Turning enterprise data into measurable business impact</title>
+  <meta name="description" content="KoraIQ builds AI-native products on foundational enterprise data: KoraIQ Analytics and Social Intelligence. Each one shows its evidence and keeps a person in charge of the decision.">
+  <link rel="canonical" href="https://koraiq.dev/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://koraiq.dev/">
+  <meta property="og:title" content="KoraIQ — Turning enterprise data into measurable business impact">
+  <meta property="og:description" content="AI-native products that show their evidence and keep a person in charge: KoraIQ Analytics and Social Intelligence.">
+  <style>
+    :root{--bg:#080c16;--panel:#0f1524;--line:#1f2738;--fg:#e7ebee;--muted:#9aa3b2;--violet:#8b7eff;--blue:#5fb4ff;--grad:linear-gradient(135deg,#8b7eff,#5fb4ff)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--fg);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55}
+    a{color:inherit;text-decoration:none}
+    .shell{width:min(1120px,calc(100% - 48px));margin-inline:auto}
+    nav{display:flex;align-items:center;justify-content:space-between;height:76px;border-bottom:1px solid var(--line)}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:650;letter-spacing:-.01em}
+    .links{display:flex;align-items:center;gap:26px;font-size:14px;color:var(--muted)}
+    .links a:hover{color:var(--fg)}
+    .btn{display:inline-flex;align-items:center;gap:8px;padding:11px 16px;border-radius:10px;font-size:14px;font-weight:600;border:1px solid var(--line)}
+    .btn.primary{background:var(--grad);color:#0b0f1a;border:0}
+    .btn:hover{filter:brightness(1.1)}
+    .links .btn.primary{color:#0b0f1a}
+    .chip{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border:1px solid #2d2a5a;border-radius:999px;background:#12112a;color:#b9b1ff;font:600 11px/1 ui-monospace,Menlo,monospace;letter-spacing:.12em;text-transform:uppercase}
+    .chip i{width:6px;height:6px;border-radius:50%;background:var(--violet)}
+    header.hero{padding:104px 0 88px}
+    h1{font-size:clamp(40px,6.2vw,76px);line-height:1.03;letter-spacing:-.035em;margin:26px 0 24px;max-width:960px;font-weight:650}
+    h1 em,h2 em{font-style:italic;font-family:Georgia,serif;font-weight:400;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lede{font-size:20px;color:var(--muted);max-width:700px;margin:0}
+    .actions{display:flex;gap:12px;margin-top:36px;flex-wrap:wrap}
+    section{padding:88px 0;border-top:1px solid var(--line)}
+    .kicker{font:600 12px/1 ui-monospace,Menlo,monospace;letter-spacing:.14em;color:var(--muted);text-transform:uppercase;margin:0}
+    h2{font-size:clamp(30px,4vw,46px);line-height:1.08;letter-spacing:-.03em;margin:16px 0 14px;font-weight:650;max-width:760px}
+    .intro{color:var(--muted);max-width:640px;margin:0 0 44px}
+    .grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:30px;display:flex;flex-direction:column}
+    .product h3{font-size:28px;letter-spacing:-.025em;margin:22px 0 6px}
+    .product .tag{color:#c9c2ff;font-weight:600;margin:0 0 14px}
+    .product p{color:var(--muted);margin:0 0 16px}
+    .product ul{margin:0 0 22px;padding:0;list-style:none;color:var(--fg);font-size:15px}
+    .product li{padding:7px 0 7px 22px;position:relative;border-top:1px solid var(--line)}
+    .product li:before{content:"";position:absolute;left:2px;top:15px;width:8px;height:8px;border-radius:50%;background:var(--grad)}
+    .status{margin-top:auto;padding-top:6px;font:500 12px/1.5 ui-monospace,Menlo,monospace;color:var(--muted)}
+    .status b{color:#b9b1ff;font-weight:600}
+    .product .btn{align-self:flex-start;margin-top:18px}
+    .card h3.p{font-size:21px;letter-spacing:-.02em;margin:18px 0 8px}
+    .card p.p{color:var(--muted);margin:0}
+    .num{font:600 12px ui-monospace,Menlo,monospace;color:var(--violet)}
+    .path .card.next{background:linear-gradient(160deg,#1a1840,#0f1a30);border-color:#3a3480}
+    .maker{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center}
+    .maker p{color:var(--muted);max-width:680px;margin:0}
+    .cta{text-align:center}
+    .cta h2{margin-inline:auto}
+    .cta .intro{margin:0 auto}
+    .cta .actions{justify-content:center}
+    footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:13px}
+    footer .shell{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    footer a:hover{color:var(--fg)}
+    :focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:6px}
+    @media(max-width:860px){.grid2,.grid3,.maker{grid-template-columns:1fr}.links a:not(.btn){display:none}header.hero{padding:64px 0 60px}section{padding:64px 0}.lede{font-size:18px}}
+    @media(max-width:520px){.shell{width:calc(100% - 32px)}.card{padding:22px}.actions{flex-direction:column}.actions .btn{justify-content:center}}
+  </style>
+</head>
+<body>
+  <nav class="shell" aria-label="Main">
+    <a class="brand" href="/"><img src="/favicon.svg" alt="" width="24" height="24">KoraIQ</a>
+    <div class="links"><a href="#products">Products</a><a href="#approach">Approach</a><a href="#direction">Where we&rsquo;re going</a><a class="btn primary" href="mailto:demo@koraiq.dev?subject=KoraIQ">Talk to us</a></div>
+  </nav>
+
+  <main>
+    <header class="hero shell">
+      <span class="chip"><i></i>Data &amp; agentic AI products</span>
+      <h1>Turning enterprise data into measurable <em>business impact.</em></h1>
+      <p class="lede">KoraIQ builds AI-native products on your foundational enterprise data. Each one shows its evidence, keeps a person in charge of the decision, and tells you plainly what it can and cannot do yet.</p>
+      <div class="actions"><a class="btn primary" href="#products">See the products &darr;</a><a class="btn" href="mailto:demo@koraiq.dev?subject=KoraIQ%20pilot%20request">Talk to us about a pilot</a></div>
+    </header>
+
+    <section id="products" class="shell" aria-labelledby="products-h">
+      <p class="kicker">Products</p>
+      <h2 id="products-h">Two products, <em>one standard of trust.</em></h2>
+      <p class="intro">Both are in pilot. Each page says what is live, what is still being validated, and where its numbers come from.</p>
+      <div class="grid2">
+        <article class="card product">
+          <span class="chip"><i></i>Governed analytics</span>
+          <h3>KoraIQ Analytics</h3>
+          <p class="tag">Agentic analytics you can trust.</p>
+          <p>Ask a business question in plain English. Answers come from your certified business ontology: the metrics and definitions your data team approved, checked against your data policies before anything runs, with an evidence record behind every number.</p>
+          <ul><li>Refuses instead of guessing</li><li>Policy checks before anything runs</li><li>A named person approves costly or sensitive queries</li></ul>
+          <p class="status"><b>Pilot</b> · one dataset on PostgreSQL or DuckDB today</p>
+          <a class="btn primary" href="https://analytics.koraiq.dev/" target="_blank" rel="noreferrer">Visit KoraIQ Analytics &nearr;</a>
+        </article>
+        <article class="card product">
+          <span class="chip"><i></i>Market signals</span>
+          <h3>Social Intelligence</h3>
+          <p class="tag">Know what AI builders are talking about before you write.</p>
+          <p>For marketers at AI and developer-tool companies: the topics people cover on YouTube and X, with links to the source posts, refreshed twice a week.</p>
+          <ul><li>Every count links back to its source</li><li>States how accurate its topic labels are</li><li>A named reviewer approves recommendations</li></ul>
+          <p class="status"><b>Pilot</b> · topic labels still being validated against human review</p>
+          <a class="btn primary" href="https://signals.koraiq.dev/" target="_blank" rel="noreferrer">Visit Social Intelligence &nearr;</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="approach" class="shell" aria-labelledby="approach-h">
+      <p class="kicker">Approach</p>
+      <h2 id="approach-h">What every KoraIQ product <em>commits to.</em></h2>
+      <p class="intro">The same three commitments, whichever product you use.</p>
+      <div class="grid3">
+        <div class="card"><span class="num">01</span><h3 class="p">Outcomes you can measure</h3><p class="p">Every product says what it measured, where the data came from, and how accurate it is, so you can judge the impact yourself.</p></div>
+        <div class="card"><span class="num">02</span><h3 class="p">Faster time to value</h3><p class="p">Start with a pilot on your own data and one clear question, not a long rollout. Widen it once it has earned trust.</p></div>
+        <div class="card"><span class="num">03</span><h3 class="p">Trust at every step</h3><p class="p">Certified definitions, policy checks before anything runs, and a person who approves the decisions that matter. When it can&rsquo;t answer safely, it says so.</p></div>
+      </div>
+    </section>
+
+    <section id="direction" class="shell path" aria-labelledby="direction-h">
+      <p class="kicker">Where we&rsquo;re going</p>
+      <h2 id="direction-h">From pilot to <em>everyday use.</em></h2>
+      <p class="intro">Where KoraIQ is today, and what it is working toward.</p>
+      <div class="grid2">
+        <div class="card"><span class="num">NOW</span><h3 class="p">Two products in pilot</h3><p class="p">KoraIQ Analytics and Social Intelligence run on real data in pilot, with their limits stated on each product page.</p></div>
+        <div class="card next"><span class="num">NEXT</span><h3 class="p">Measurable impact in everyday use</h3><p class="p">Taking both products from pilot to everyday use with customers: foundational enterprise data turned into measurable business impact, delivered faster, with trust earned at every step.</p></div>
+      </div>
+    </section>
+
+    <section class="shell" aria-labelledby="maker-h">
+      <div class="maker">
+        <div><p class="kicker">Who builds KoraIQ</p><h2 id="maker-h">Built on two decades of <em>data foundations.</em></h2><p>KoraIQ is built by Gopal Patwa, who spent two decades building data, search and analytics systems at Rubrik, PlayStation and StubHub/eBay.</p></div>
+        <a class="btn" href="https://gpatwa.koraiq.dev/" target="_blank" rel="noreferrer">About Gopal &nearr;</a>
+      </div>
+    </section>
+
+    <section class="shell cta" aria-labelledby="cta-h">
+      <p class="kicker">Talk to us</p>
+      <h2 id="cta-h">Have data you want <em>to trust?</em></h2>
+      <p class="intro">Tell us which question you need answered and where your data lives. We&rsquo;ll tell you honestly whether a pilot fits.</p>
+      <div class="actions"><a class="btn primary" href="mailto:demo@koraiq.dev?subject=KoraIQ%20pilot%20request">Email demo@koraiq.dev</a></div>
+    </section>
+  </main>
+
+  <footer><div class="shell"><span>KoraIQ · koraiq.dev</span><span><a href="https://analytics.koraiq.dev/">KoraIQ Analytics</a> · <a href="https://signals.koraiq.dev/">Social Intelligence</a> · <a href="https://gpatwa.koraiq.dev/">Gopal Patwa</a></span></div></footer>
+</body>
+</html>
